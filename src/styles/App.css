@@ -1,0 +1,338 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ================= RESET ================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* ================= ROOT COLORS ================= */
+
+:root{
+
+  --primary:#0f766e;
+  --primary-light:#14b8a6;
+  --secondary:#06b6d4;
+
+  --background:#f1f8ff;
+  --surface:#ffffff;
+
+  --heading:#0f172a;
+  --text:#475569;
+
+  --border:#dbeafe;
+
+  --shadow:0 12px 35px rgba(15,118,110,.12);
+
+}
+
+/* ================= BODY ================= */
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:"Poppins",sans-serif;
+  background:linear-gradient(135deg,#eef8ff,#f8fcff,#ffffff);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+}
+
+/* ================= ROOT ================= */
+
+html,
+body,
+#root{
+  width:100%;
+  min-height:100vh;
+  margin:0;
+  padding:0;
+}
+
+/* ================= PAGE ================= */
+
+.page{
+  width:100%;
+  min-height:80vh;
+  padding:50px;
+  animation:fadeIn .7s ease;
+}
+
+/* ================= HEADINGS ================= */
+
+h1{
+  color:var(--heading);
+  font-size:42px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+h2{
+  color:var(--heading);
+  font-size:34px;
+  font-weight:600;
+  margin-bottom:18px;
+}
+
+h3{
+  color:var(--heading);
+  font-size:24px;
+  font-weight:600;
+}
+
+/* ================= TEXT ================= */
+
+p{
+  color:var(--text);
+  font-size:16px;
+}
+
+/* ================= LINKS ================= */
+
+a{
+  text-decoration:none;
+  color:inherit;
+  transition:.3s;
+}
+
+/* ================= IMAGE ================= */
+
+img{
+  width:100%;
+  display:block;
+}
+
+/* ================= BUTTON ================= */
+
+button{
+  padding:13px 28px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:white;
+  font-family:inherit;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.35s;
+}
+
+button:hover{
+  transform:translateY(-4px) scale(1.02);
+  box-shadow:0 15px 35px rgba(6,182,212,.35);
+}
+
+/* ================= FORM ================= */
+
+input,
+textarea,
+select{
+
+  width:100%;
+  padding:14px 16px;
+
+  border:1px solid var(--border);
+
+  border-radius:12px;
+
+  font-family:inherit;
+  font-size:16px;
+
+  background:#fff;
+
+  transition:.3s;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+  outline:none;
+
+  border-color:var(--primary-light);
+
+  box-shadow:0 0 0 4px rgba(20,184,166,.18);
+
+}
+
+/* ================= COMMON CARD ================= */
+
+.card{
+
+  background:rgba(255,255,255,.92);
+
+  backdrop-filter:blur(12px);
+
+  border-radius:20px;
+
+  box-shadow:var(--shadow);
+
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn{
+
+  from{
+
+    opacity:0;
+    transform:translateY(25px);
+
+  }
+
+  to{
+
+    opacity:1;
+    transform:translateY(0);
+
+  }
+
+}
+
+/* ================= DARK MODE ================= */
+
+.dark{
+
+  background:#0f172a;
+  color:#e2e8f0;
+
+}
+
+.dark h1,
+.dark h2,
+.dark h3{
+
+  color:white;
+
+}
+
+.dark p{
+
+  color:#cbd5e1;
+
+}
+
+.dark input,
+.dark textarea,
+.dark select{
+
+  background:#1e293b;
+  color:white;
+  border:1px solid #334155;
+
+}
+
+.dark .card{
+
+  background:#1e293b;
+
+  color:white;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+  .page{
+
+    padding:35px;
+
+  }
+
+}
+
+@media(max-width:768px){
+
+  .page{
+
+    padding:20px;
+
+  }
+
+  h1{
+
+    font-size:32px;
+
+  }
+
+  h2{
+
+    font-size:26px;
+
+  }
+
+  h3{
+
+    font-size:20px;
+
+  }
+
+  button{
+
+    width:100%;
+
+  }
+
+}
+.light {
+  background-color: #f4f8fb;
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+.dark {
+  background-color: #0f172a;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* smooth transition */
+body {
+  margin: 0;
+  transition: all 0.3s ease;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.dark body {
+  background: #0f172a;
+  color: #ffffff;
+}
+button {
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+.dark input,
+.dark textarea,
+.dark select {
+  background: #1e293b;
+  color: #fff;
+  border: 1px solid #334155;
+}
+
+.dark .card {
+  background: #1e293b;
+  color: #fff;
+}

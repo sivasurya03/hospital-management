@@ -1,0 +1,30 @@
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 2.0;
+  cursor: pointer;
+}
+
+/* MAIN TEXT */
+.logo-main {
+  display: flex;
+  align-items: left;
+  gap: 6px;
+
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* PLUS COLOR */
+.logo-main span {
+  color: #e0f2fe;
+}
+
+/* SUB TEXT */
+.logo-sub {
+  font-size: 12px;
+  color: #e0f2fe;
+  margin-top: 2px;
+  opacity: 0.95;
+}

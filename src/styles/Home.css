@@ -1,0 +1,336 @@
+/* ================= GLOBAL ================= */
+
+.home-page {
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+/* LIGHT MODE */
+.light .home-page {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+/* DARK MODE */
+.dark .home-page {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 130px 20px;
+}
+
+/* LIGHT HERO */
+.light .hero {
+  background: linear-gradient(135deg,#0f766e,#06b6d4,#38bdf8);
+  color: #fff;
+}
+
+/* DARK HERO */
+.dark .hero {
+  background: linear-gradient(135deg,#0b1220,#0f172a,#1e293b);
+  color: #f1f5f9;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+}
+
+.hero::before {
+  width: 450px;
+  height: 450px;
+  background: rgba(255,255,255,0.08);
+  top: -180px;
+  right: -120px;
+}
+
+.hero::after {
+  width: 350px;
+  height: 350px;
+  background: rgba(255,255,255,0.05);
+  bottom: -150px;
+  left: -100px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: inherit;
+}
+
+.hero p {
+  font-size: 20px;
+  line-height: 1.9;
+  max-width: 760px;
+  margin: auto;
+  color: inherit;
+}
+
+.hero button {
+  margin-top: 40px;
+  padding: 16px 38px;
+  border: none;
+  border-radius: 50px;
+  background: #fff;
+  color: #0f766e;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* ================= STATS ================= */
+
+.stats {
+  max-width: 1300px;
+  margin: -70px auto 0;
+  padding: 0 30px 70px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 25px;
+  position: relative;
+  z-index: 5;
+}
+
+.card {
+  border-radius: 22px;
+  padding: 35px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* LIGHT CARD */
+.light .card {
+  background: rgba(255,255,255,0.95);
+  color: #0f172a;
+  box-shadow: 0 18px 40px rgba(15,118,110,0.12);
+}
+
+/* DARK CARD */
+.dark .card {
+  background: #1e293b;
+  color: #f1f5f9;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+  transform: translateY(-12px);
+}
+
+.card h2,
+.card p {
+  color: inherit;
+}
+
+.card h2 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+/* ================= ABOUT ================= */
+
+.about-home {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px 80px;
+  text-align: center;
+}
+
+.about-home h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: inherit;
+}
+
+.about-home p {
+  font-size: 18px;
+  line-height: 1.9;
+  color: inherit;
+}
+
+/* ================= DEPARTMENTS ================= */
+
+.departments {
+  padding: 80px 30px;
+  transition: 0.3s;
+}
+
+/* LIGHT */
+.light .departments {
+  background: #f8fbff;
+}
+
+/* DARK */
+.dark .departments {
+  background: #0b1220;
+}
+
+.departments h2 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 50px;
+  color: inherit;
+}
+
+.department-grid {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 25px;
+}
+
+.department-card {
+  padding: 35px 25px;
+  border-radius: 22px;
+  text-align: center;
+  font-size: 52px;
+  transition: 0.3s;
+}
+
+/* LIGHT */
+.light .department-card {
+  background: #fff;
+  color: #0f172a;
+  box-shadow: 0 15px 35px rgba(15,118,110,0.10);
+}
+
+/* DARK */
+.dark .department-card {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+.department-card:hover {
+  transform: translateY(-12px);
+}
+
+.department-card h3,
+.department-card p {
+  color: inherit;
+}
+
+/* ================= EMERGENCY ================= */
+
+.emergency {
+  margin-top: 80px;
+  text-align: center;
+  padding: 80px 20px;
+  color: #fff;
+}
+
+/* LIGHT */
+.light .emergency {
+  background: linear-gradient(135deg,#0f766e,#14b8a6);
+}
+
+/* DARK */
+.dark .emergency {
+  background: linear-gradient(135deg,#0b3b35,#064e3b);
+}
+
+.emergency h2,
+.emergency p {
+  color: #fff;
+}
+
+.emergency h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.emergency p {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px) {
+  .stats {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .department-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+}
+
+@media(max-width:768px) {
+  .hero {
+    padding: 90px 20px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
+  }
+
+  .department-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-home h2 {
+    font-size: 30px;
+  }
+
+  .departments h2 {
+    font-size: 30px;
+  }
+
+  .emergency h2 {
+    font-size: 30px;
+  }
+
+  .emergency p {
+    font-size: 22px;
+  }
+}
+
+@media(max-width:480px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .card h2 {
+    font-size: 30px;
+  }
+}

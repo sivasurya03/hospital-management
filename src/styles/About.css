@@ -1,0 +1,217 @@
+/* ================= ABOUT PAGE ================= */
+
+.about-page {
+  max-width: 1300px;
+  margin: auto;
+  padding: 50px 20px;
+  color: inherit;
+}
+
+/* ================= HERO ================= */
+
+.about-hero {
+  text-align: center;
+  padding: 100px 30px;
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* LIGHT HERO */
+.light .about-hero {
+  background: linear-gradient(135deg,#0f4c81,#1976d2);
+  color: #ffffff;
+}
+
+/* DARK HERO */
+.dark .about-hero {
+  background: linear-gradient(135deg,#0b1220,#1e293b,#334155);
+  color: #f1f5f9;
+}
+
+.about-hero h1 {
+  font-size: 54px;
+  margin-bottom: 18px;
+  color: inherit;
+}
+
+.about-hero p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.9;
+  color: inherit;
+}
+
+/* ================= MISSION / VISION ================= */
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 30px;
+  margin: 80px 0;
+}
+
+/* CARD BASE */
+.about-card {
+  padding: 40px;
+  border-radius: 22px;
+  transition: 0.3s ease;
+}
+
+/* LIGHT CARD */
+.light .about-card {
+  background: rgba(255,255,255,0.9);
+  color: #0f172a;
+  border: 1px solid rgba(15,76,129,0.08);
+}
+
+/* DARK CARD */
+.dark .about-card {
+  background: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+}
+
+.about-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 22px 45px rgba(0,0,0,.15);
+}
+
+/* FORCE TEXT CONSISTENCY */
+.about-card h1,
+.about-card h2,
+.about-card h3,
+.about-card p,
+.about-card span {
+  color: inherit;
+}
+
+/* ================= WHY CHOOSE ================= */
+
+.why-choose {
+  margin-top: 90px;
+}
+
+.why-choose h2 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 45px;
+  color: inherit;
+}
+
+.choose-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 28px;
+}
+
+/* CARD */
+.choose-card {
+  padding: 40px 25px;
+  text-align: center;
+  border-radius: 22px;
+  transition: 0.3s ease;
+}
+
+/* LIGHT */
+.light .choose-card {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 12px 25px rgba(0,0,0,.08);
+}
+
+/* DARK */
+.dark .choose-card {
+  background: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+}
+
+.choose-card:hover {
+  transform: translateY(-10px);
+}
+
+/* ICON */
+.choose-card .icon {
+  font-size: 46px;
+  color: #1976d2;
+  margin-bottom: 10px;
+}
+
+/* FORCE TEXT */
+.choose-card h1,
+.choose-card h2,
+.choose-card h3,
+.choose-card p,
+.choose-card span {
+  color: inherit;
+}
+
+/* ================= STATS ================= */
+
+.hospital-stats {
+  margin-top: 90px;
+}
+
+.hospital-stats h2 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 45px;
+  color: inherit;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 25px;
+}
+
+/* STAT BOX */
+.stat-box {
+  text-align: center;
+  padding: 40px;
+  border-radius: 22px;
+  transition: 0.3s ease;
+  color: #fff;
+  background: linear-gradient(135deg,#0f4c81,#1976d2);
+}
+
+.stat-box:hover {
+  transform: scale(1.07);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:1024px){
+  .choose-grid,
+  .stats-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (max-width:768px){
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+
+  .choose-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-choose h2,
+  .hospital-stats h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width:480px){
+  .about-hero h1 {
+    font-size: 28px;
+  }
+}
